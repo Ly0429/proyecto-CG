@@ -141,6 +141,8 @@ function drawBall(color, percentage) {
 
 function update() {
 
+    //speed = 0;
+
         // Control con teclado
     if (keys["ArrowRight"]) {
         speed = 2;
